@@ -1,0 +1,67 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    namespace 'com.example.swiftgoapp'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.swiftgoapp"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        vectorDrawables.useSupportLibrary = true
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+
+    // AndroidX Core and Activity libraries
+    implementation (libs.github.glide)
+    implementation (libs.imageslideshow)
+    implementation libs.appcompat.v161
+    implementation libs.support.annotations
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'androidx.viewpager2:viewpager2:1.0.0'
+    implementation 'com.github.bumptech.glide:glide:4.12.0'
+    implementation 'com.makeramen:roundedimageview:2.3.0'
+    implementation 'com.github.transferwise:sequence-layout:1.2.0'
+    implementation 'com.github.ybq:Android-SpinKit:1.4.0'
+    implementation ("com.razorpay:checkout:1.6.37")
+    implementation("de.hdodenhof:circleimageview:3.1.0")
+    implementation 'com.facebook.shimmer:shimmer:0.5.0'
+    implementation "androidx.swiperefreshlayout:swiperefreshlayout:1.1.0"
+    annotationProcessor (libs.compiler)
+    implementation(libs.okhttp)
+    implementation (libs.library)
+    implementation (libs.lottie.v620)
+    implementation (libs.pinview)
+    implementation libs.material.v190
+    implementation (libs.volley)
+    implementation (libs.glide.transformations)
+    implementation (libs.gson)
+    implementation libs.appcompat
+    implementation libs.material
+    implementation (libs.material.v1110)
+    implementation libs.activity
+    implementation libs.constraintlayout
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+}
