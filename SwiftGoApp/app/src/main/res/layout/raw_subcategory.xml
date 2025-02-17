@@ -1,0 +1,36 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_margin="10dp"
+    android:orientation="vertical"
+    android:padding="10dp"
+    app:cardBackgroundColor="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/imgbg"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/imgSubCategory"
+            android:layout_width="166dp"
+            android:layout_height="148dp"
+            android:layout_gravity="center"
+            android:src="@drawable/imgprod" />
+
+        <TextView
+            android:id="@+id/nameSubCategory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fresh Fruit"
+            android:textColor="@color/black"
+            android:fontFamily="@font/besley"
+            android:layout_gravity="center"
+            android:textSize="15dp"
+            android:layout_marginBottom="10dp" />
+
+    </LinearLayout>
+</LinearLayout>

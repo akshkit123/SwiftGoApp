@@ -1,0 +1,531 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.ProfileActivity">
+
+    <LinearLayout
+        android:id="@+id/headerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:layout_marginBottom="0dp"
+        android:background="@color/lightgreen">
+
+        <ImageView
+            android:id="@+id/imgProfile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:src="@drawable/arrowleft"
+            android:layout_marginEnd="12dp"
+            android:contentDescription="Back Button"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Profile"
+            android:textSize="20dp"
+            android:textStyle="bold"
+            android:fontFamily="@font/besley"
+            android:textColor="@android:color/white"/>
+    </LinearLayout>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefreshLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/lightgreen"
+            android:orientation="vertical">
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:weightSum="100"
+                android:orientation="vertical"
+                >
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bgappbar"
+                    android:padding="15dp">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_weight="100"
+                        android:paddingLeft="15dp"
+                        android:weightSum="100"
+                        android:orientation="vertical">
+
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:id="@+id/userName"
+                            android:layout_height="0dp"
+                            android:text="Your Account"
+                            android:layout_weight="40"
+                            android:fontFamily="@font/besley"
+                            android:textColor="@color/white"
+                            android:textSize="15dp"
+                            android:gravity="center"
+                            />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:id="@+id/userEmail"
+                            android:layout_height="0dp"
+                            android:text="xxx@gmail.com"
+                            android:layout_weight="30"
+                            android:fontFamily="@font/besley"
+                            android:gravity="center"
+                            android:textColor="@color/white"
+                            android:layout_marginTop="2dp"
+                            android:textSize="12sp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="0dp"
+                            android:id="@+id/userPhoneno"
+                            android:text="+91 XXXXXXXXXX"
+                            android:layout_weight="30"
+                            android:fontFamily="@font/besley"
+                            android:gravity="center"
+                            android:textColor="@color/white"
+                            android:layout_marginTop="1dp"
+                            android:textSize="12sp"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_weight="30">
+
+                        <!--                        <de.hdodenhof.circleimageview.CircleImageView-->
+                        <!--                            android:id="@+id/prfImage1"-->
+                        <!--                            android:layout_width="match_parent"-->
+                        <!--                            android:layout_height="60dp"-->
+                        <!--                            android:src="@mipmap/header_img"-->
+                        <!--                            app:civ_border_color="@color/black"-->
+                        <!--                            app:civ_border_width="1dp"-->
+                        <!--                            android:layout_marginLeft="10dp"-->
+                        <!--                            android:layout_gravity="center">-->
+                        <!--                        </de.hdodenhof.circleimageview.CircleImageView>-->
+
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginBottom="-15dp"
+                    android:layout_marginTop="20dp"
+                    app:contentPadding="15dp"
+                    android:backgroundTint="@color/lightcream"
+                    app:cardElevation="20dp"
+                    app:cardCornerRadius="20dp">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:paddingLeft="10dp"
+                                android:text="Your Information"
+                                android:fontFamily="@font/besley"
+                                android:textSize="15sp"
+                                android:textStyle="bold"/>
+
+                            <LinearLayout
+                                android:id="@+id/editProfile"
+                                android:layout_width="match_parent"
+                                android:layout_height="25dp"
+                                android:layout_marginTop="20dp"
+                                android:weightSum="100">
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:layout_weight="10"
+                                    android:src="@mipmap/edit_profile"
+                                    app:tint="@color/black" />
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="match_parent"
+                                    android:layout_weight="80"
+                                    android:gravity="center_vertical"
+                                    android:paddingLeft="10dp"
+                                    android:text="Edit Profile"
+                                    android:textColor="@color/black"
+                                    android:textSize="14sp" />
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:layout_weight="10"
+                                    android:src="@mipmap/forward"
+                                    app:tint="@color/black" />
+
+                            </LinearLayout>
+
+
+
+                            <LinearLayout
+                                android:id="@+id/forgotPassword"
+                                android:layout_width="match_parent"
+                                android:layout_height="25dp"
+                                android:layout_marginTop="20dp"
+                                android:weightSum="100">
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:layout_weight="10"
+                                    android:src="@mipmap/password"
+                                    app:tint="@color/black" />
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="match_parent"
+                                    android:layout_weight="80"
+                                    android:gravity="center_vertical"
+                                    android:paddingLeft="10dp"
+                                    android:text="Forgot Password"
+                                    android:textColor="@color/black"
+                                    android:textSize="14sp" />
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:layout_weight="10"
+                                    android:src="@mipmap/forward"
+                                    app:tint="@color/black" />
+
+                            </LinearLayout>
+
+
+
+                            <LinearLayout
+                                android:id="@+id/yourOrders"
+                                android:layout_width="match_parent"
+                                android:layout_height="25dp"
+                                android:layout_marginTop="20dp"
+                                android:weightSum="100">
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:layout_weight="10"
+                                    android:src="@mipmap/orders"
+                                    app:tint="@color/black" />
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="match_parent"
+                                    android:layout_weight="80"
+                                    android:gravity="center_vertical"
+                                    android:paddingLeft="10dp"
+                                    android:text="Orders"
+                                    android:textColor="@color/black"
+                                    android:textSize="14sp"
+                                    />
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:layout_weight="10"
+                                    android:src="@mipmap/forward"
+                                    app:tint="@color/black" />
+
+                            </LinearLayout>
+
+
+
+                            <LinearLayout
+                                android:id="@+id/orderHistory"
+                                android:layout_width="match_parent"
+                                android:layout_height="25dp"
+                                android:layout_marginTop="20dp"
+                                android:weightSum="100">
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:layout_weight="10"
+                                    android:src="@mipmap/order_history"
+                                    app:tint="@color/black" />
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="match_parent"
+                                    android:layout_weight="80"
+                                    android:gravity="center_vertical"
+                                    android:paddingLeft="10dp"
+                                    android:text="Order History"
+                                    android:textColor="@color/black"
+                                    android:textSize="14sp" />
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:layout_weight="10"
+                                    android:src="@mipmap/forward"
+                                    app:tint="@color/black" />
+
+                            </LinearLayout>
+
+
+
+                            <LinearLayout
+                                android:id="@+id/yourCoupons"
+                                android:layout_width="match_parent"
+                                android:layout_height="25dp"
+                                android:layout_marginTop="20dp"
+                                android:weightSum="100">
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:layout_weight="10"
+                                    android:src="@mipmap/coupons"
+                                    app:tint="@color/black" />
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="match_parent"
+                                    android:layout_weight="80"
+                                    android:gravity="center_vertical"
+                                    android:paddingLeft="10dp"
+                                    android:text="Coupons"
+                                    android:textColor="@color/black"
+                                    android:textSize="14sp" />
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:layout_weight="10"
+                                    android:src="@mipmap/forward"
+                                    app:tint="@color/black" />
+
+                            </LinearLayout>
+
+
+
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_marginTop="300dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Other Information"
+                                android:fontFamily="@font/besley"
+                                android:textSize="15sp"
+                                android:textStyle="bold"
+                                android:paddingLeft="10dp"/>
+
+                            <LinearLayout
+                                android:id="@+id/aboutUs"
+                                android:layout_width="match_parent"
+                                android:layout_height="25dp"
+                                android:weightSum="100"
+                                android:layout_marginTop="20dp">
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="10"
+                                    app:tint="@color/black"
+                                    android:layout_gravity="center"
+                                    android:src="@mipmap/aboutus"/>
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="match_parent"
+                                    android:layout_weight="80"
+                                    android:text="About us"
+                                    android:gravity="center_vertical"
+                                    android:paddingLeft="10dp"
+                                    android:textSize="14sp"
+                                    android:textColor="@color/black"/>
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:src="@mipmap/forward"
+                                    app:tint="@color/black"
+                                    android:layout_gravity="center"
+                                    android:layout_weight="10"/>
+
+                            </LinearLayout>
+
+
+
+                            <LinearLayout
+                                android:id="@+id/contactUs"
+                                android:layout_width="match_parent"
+                                android:layout_height="25dp"
+                                android:weightSum="100"
+                                android:layout_marginTop="20dp">
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="10"
+                                    app:tint="@color/black"
+                                    android:layout_gravity="center"
+                                    android:src="@mipmap/contactus"/>
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="match_parent"
+                                    android:layout_weight="80"
+                                    android:text="Contact us"
+                                    android:gravity="center_vertical"
+                                    android:paddingLeft="10dp"
+                                    android:textSize="14sp"
+                                    android:textColor="@color/black"/>
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:src="@mipmap/forward"
+                                    app:tint="@color/black"
+                                    android:layout_gravity="center"
+                                    android:layout_weight="10"/>
+
+                            </LinearLayout>
+
+
+
+                            <LinearLayout
+                                android:id="@+id/privacyPolicy"
+                                android:layout_width="match_parent"
+                                android:layout_height="25dp"
+                                android:weightSum="100"
+                                android:layout_marginTop="20dp">
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="10"
+                                    app:tint="@color/black"
+                                    android:layout_gravity="center"
+                                    android:src="@mipmap/privacy_policy"/>
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="match_parent"
+                                    android:layout_weight="80"
+                                    android:text="Privacy Policy"
+                                    android:gravity="center_vertical"
+                                    android:paddingLeft="10dp"
+                                    android:textSize="14sp"
+                                    android:textColor="@color/black"/>
+
+                                <ImageView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:src="@mipmap/forward"
+                                    app:tint="@color/black"
+                                    android:layout_gravity="center"
+                                    android:layout_weight="10"/>
+
+                            </LinearLayout>
+
+
+
+                            <LinearLayout
+                                android:id="@+id/logOut"
+                                android:layout_width="match_parent"
+                                android:layout_height="40dp"
+                                android:gravity="center"
+                                android:layout_marginTop="70dp">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="40dp"
+                                    android:fontFamily="@font/besley"
+                                    android:text="Log Out"
+                                    android:layout_marginTop="5dp"
+                                    android:textSize="14sp"
+                                    android:layout_gravity="center"
+                                    android:gravity="center"
+                                    android:textStyle="bold"
+                                    android:textColor="@color/lightgreen"/>
+
+
+
+
+                            </LinearLayout>
+
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="50dp"/>
+
+
+
+                        </LinearLayout>
+
+                    </RelativeLayout>
+
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+    </androidx.core.widget.NestedScrollView>
+
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+
+</LinearLayout>

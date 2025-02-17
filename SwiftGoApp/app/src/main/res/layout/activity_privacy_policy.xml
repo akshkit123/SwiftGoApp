@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.Privacy_Policy">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/headerLayout"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            android:layout_marginBottom="0dp"
+            android:background="@drawable/bgappbar">
+
+            <ImageView
+                android:id="@+id/imgPrivacyPolicy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/arrowleft"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="Back Button"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Privacy Policy"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"/>
+        </LinearLayout>
+
+
+        <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+
+        <TextView
+            android:id="@+id/tvPrivacyContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:layout_margin="10dp"
+            android:textColor="#444444"
+            android:lineSpacingExtra="6dp"
+            android:text="Effective Date: March 7, 2025\n\n
+We value your privacy. This page explains how SwiftGo collects, uses, and protects your information.\n\n
+1. Information We Collect:\n
+- Name, phone, email, delivery address\n
+- Payment details (via Razorpay)\n
+- Location (only with permission)\n\n
+2. How We Use Your Info:\n
+- To deliver your orders\n
+- To process payments\n
+- To improve the app\n
+- To send offers (if you opt in)\n\n
+3. Sharing:\n
+- Only with delivery &amp; payment partners\n
+- We never sell your data\n\n
+4. Your Choices:\n
+- You can update or delete your data\n
+- You can turn off location anytime\n\n
+5. Security:\n
+- Your info is protected with modern security measures\n\n
+6. Contact Us:\n
+support@swiftgoapp.com | +91-6355240520" />
+
+    </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

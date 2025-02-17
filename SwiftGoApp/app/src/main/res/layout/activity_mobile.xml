@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.MobileActivity">
+
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        app:lottie_rawRes="@raw/mobileotp"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        android:layout_marginTop="20dp"
+        android:elevation="50dp"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp"
+        android:layout_marginTop="20dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Glad to"
+            android:textSize="35dp"
+            android:textColor="@color/darkgreen"
+            android:textStyle="bold"
+            android:fontFamily="@font/acme"
+            android:letterSpacing="0.03"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="See you!"
+            android:textSize="35dp"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:fontFamily="@font/acme"
+            android:letterSpacing="0.03"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enter Phone Number, We will send you 4 digit OTP to verify Phone numner"
+            android:textSize="16dp"
+            android:fontFamily="@font/acme"
+            android:layout_marginTop="10dp"
+            android:letterSpacing="0.03"/>
+
+
+
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:hint="Phone Number"
+            app:endIconMode="clear_text"
+            app:endIconTint="@color/white"
+            app:boxCornerRadiusTopStart="10dp"
+            app:boxCornerRadiusTopEnd="10dp"
+            app:boxCornerRadiusBottomStart="10dp"
+            app:boxCornerRadiusBottomEnd="10dp"
+            app:counterEnabled="true"
+            app:counterMaxLength="10"
+            app:prefixText="+91">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editTextPhoneNumber"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:drawablePadding="5dp"
+                android:drawableTint="@color/black"
+                android:drawableLeft="@drawable/phone"
+                android:background="@drawable/loginedit"
+                android:inputType="phone"
+                android:padding="15dp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+    </LinearLayout>
+
+
+    <Button
+        android:id="@+id/btnGenerateOTP"
+        android:layout_width="370dp"
+        android:layout_height="wrap_content"
+        android:text="Generate OTP"
+        android:layout_gravity="center"
+        android:padding="20dp"
+        android:textSize="15dp"
+        android:backgroundTint="@color/darkgreen"
+        android:textColor="#ffffff"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp" />
+
+
+</LinearLayout>

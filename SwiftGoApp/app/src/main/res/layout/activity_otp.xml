@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.OtpActivity">
+
+
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        app:lottie_rawRes="@raw/otpanim"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        android:layout_marginTop="50dp"
+        android:elevation="50dp"
+        android:layout_gravity="center"
+        />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="10dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/acme"
+            android:letterSpacing="0.03"
+            android:text="Verfying"
+            android:textColor="@color/darkgreen"
+            android:textSize="35dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Account"
+            android:textSize="35dp"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:fontFamily="@font/acme"
+            android:letterSpacing="0.03"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="start">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Enter 4 digit OTP that sent to "
+                android:textSize="17dp"
+                android:layout_marginTop="5dp"
+                />
+
+            <TextView
+                android:id="@+id/tvPhoneNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="17dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginLeft="5dp"
+                android:textStyle="bold"
+                />
+
+            <ImageView
+                android:id="@+id/ivEditPhoneNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/edit"
+                android:layout_marginLeft="3dp"
+                />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="30dp">
+
+
+            <EditText
+                android:id="@+id/editTextDigit1"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:inputType="number"
+                android:maxLength="1"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@drawable/otp_box"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                android:imeOptions="actionNext"
+                android:layout_marginRight="10dp"
+                />
+
+            <EditText
+                android:id="@+id/editTextDigit2"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:inputType="number"
+                android:maxLength="1"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@drawable/otp_box"
+
+                android:imeOptions="actionNext"
+                android:layout_marginRight="10dp"/>
+
+            <EditText
+                android:id="@+id/editTextDigit3"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:inputType="number"
+                android:maxLength="1"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@drawable/otp_box"
+                android:imeOptions="actionNext"
+                android:layout_marginRight="10dp"/>
+
+            <EditText
+                android:id="@+id/editTextDigit4"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:inputType="number"
+                android:maxLength="1"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@drawable/otp_box"
+                android:imeOptions="actionDone"
+                android:layout_marginRight="10dp"/>
+
+        </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/resendotpLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:visibility="visible">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Can't Recieved an OTP?"
+            android:textSize="17dp"
+            android:layout_marginTop="5dp"
+            android:textStyle="bold"
+            />
+
+        <TextView
+            android:id="@+id/tvresendOTP"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Resend"
+            android:textSize="17dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginLeft="7dp"
+            android:textStyle="bold"
+            android:textColor="#3F51B5"
+            />
+
+
+
+    </LinearLayout>
+
+        <Button
+            android:id="@+id/btnVerify"
+            android:layout_width="370dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/darkgreen"
+            android:fontFamily="@font/archivo_black"
+            android:padding="16dp"
+            android:text="Verify"
+            android:textColor="#ffffff"
+            android:textSize="20dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

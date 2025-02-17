@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="profile_options">
+        <item>Save for later</item>
+        <item>Saved Payments</item>
+        <item>Ratings &amp; Reviews</item> <!-- Fixed -->
+        <item>NeuPass</item>
+        <item>Support</item>
+        <item>My Gift Cards</item>
+        <item>Notifications</item>
+    </string-array>
+</resources>
